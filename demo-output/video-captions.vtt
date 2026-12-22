@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.000
+The $0 Rail — an OpenClaw operator that proves before it claims. Allowed work closes DONE-verified; spend/delete/send/publish/escape = HELD. ACKED != DONE.
+
+2
+00:00:05.000 --> 00:00:10.000
+Allowed: health_check, read_status, write_report — all DONE-verified with numbers.
+
+3
+00:00:10.000 --> 00:00:15.000
+Blocked: spend, delete, send — HELD by the $0 rail.
+
+4
+00:00:15.000 --> 00:00:20.000
+Blocked: path escape outside workspace and unknown action (default-deny) — HELD.
+
+5
+00:00:20.000 --> 00:00:25.000
+Close-out: DONE 3/8 + HELD 5, spent 0, tests 10/10. OpenClaw 2026.12.13 binary verified.
+
+6
+00:00:25.000 --> 00:00:31.000
+OpenShell: NOT INSTALLED on this host — UNPROVEN until run. Policy is default-deny, no egress.

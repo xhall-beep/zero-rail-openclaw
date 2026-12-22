@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+demo-output/frames/
+demo-output/concat.txt
+.env
+*.key
+*.pem
